@@ -3,7 +3,7 @@
 
 ### [[Type Definitions]]
 - [[Classes]], [[Aspects]], and [[Compounds]]
-- [[Type Elements]]
+- [[Type Sections]]
     - [[ENUMERATE]]
     - [[DEFINITIONS]]
     - [[SETTINGS]]

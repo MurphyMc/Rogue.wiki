@@ -10,6 +10,7 @@
     - [[ROUTINES]]
     - [[PROPERTIES]]
     - [[METHODS]]
+- [[Getters and Setters]]
 
 ### [[Statements]]
 - [[Control Structures]]

@@ -2,7 +2,7 @@
 -  [[Primitives]], [[Objects]], and [[Built-In Types]]
 
 ### [[Type Definitions]]
-- [[Classes, Aspects, and Compounds]]
+- [[Classes]]
 - [[Type Sections]]
     - [[ENUMERATE]]
     - [[DEFINITIONS]]

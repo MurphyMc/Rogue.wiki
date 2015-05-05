@@ -28,6 +28,6 @@
 Each class definition can have an **inline initializer** immediately following the class name.  The inline initializer lists a mix of inherited property names (without type declarations) and new property names (with type declarations) and implicitly creates an *init()* method with listed property arguments.
 
 ### Notes
-1.  Additional PROPERTIES can be declared normally.
+1.  Additional PROPERTIES and overloaded init() methods can be defined normally.
 1.  There is no way to add additional statements into the implicitly created *init()* method - you'd have to replace the inline initializer with separate property and method declarations.
 1.  [compound] classes **require** the inline initializer syntax to specify the properties that compose the compound.

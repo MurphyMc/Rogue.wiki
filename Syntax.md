@@ -9,6 +9,7 @@
     - [[ROUTINES]]
     - [[PROPERTIES]]
     - [[METHODS]]
+- [[Inline Initializers]]
 - [[Getters and Setters]]
 
 ### [[Statements]]

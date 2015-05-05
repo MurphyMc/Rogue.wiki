@@ -1,5 +1,6 @@
 ### Syntax
-    class ClassName( new_property:Type, inherited_property, ... ) : BaseClassName, ... [attributes]
+    class ClassName( new_property:Type, inherited_property, ... ) 
+        : BaseClassName, ... [attributes]
 
 ### Example
     class PointTest

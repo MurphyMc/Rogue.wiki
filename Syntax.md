@@ -3,7 +3,6 @@
 
 ### [[Type Definitions]]
 - [[Classes]]
-- [[Class Sections]]
     - [[ENUMERATE]]
     - [[DEFINITIONS]]
     - [[SETTINGS]]

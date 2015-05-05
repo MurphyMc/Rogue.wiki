@@ -1,3 +1,4 @@
+### Sections
 The properties and methods of class definitions are separated into **sections** of code that begin with a section keyword ("PROPERTIES", "METHODS", etc.) and end with another section keyword or the end of the class definition.
 
 Sections may be written in any order and you can switch back and forth between section types as desired.

@@ -1,5 +1,6 @@
 ### [[Data Types]]
 -  [[Primitives]], [[Objects]], and [[Built-In Types]]
+-  [[Literal Values]]
 
 ### [[Type Definitions]]
 - [[Classes]]

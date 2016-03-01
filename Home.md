@@ -16,3 +16,5 @@ float                    | See [Real32](Primitives).
 [Logical](Primitives)    | A true/false value AKA "boolean".
 [Real32](Primitives)     | A 32-bit real number AKA "float".
 [Real64](Primitives)     | A 64-bit real number AKA "double".
+[[String]]               | A built-in type.
+

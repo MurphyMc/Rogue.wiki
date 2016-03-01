@@ -5,7 +5,7 @@ There are four different ways to write literal strings:
 
     'A "JavaScript-style" single-quoted literal string of 2+ characters.'
 
-    //Double-slashed (like long quotes).//
+    ''Double single quotes.''
 
     @|A multi-line "verbatim" string that begins with "@|" and
      |has a continuation character of '|' on each next line.
@@ -13,6 +13,8 @@ There are four different ways to write literal strings:
      |- The '|' continuation can be indented any amount.
      |- Escape sequences are ignored - the sequence \n is
      |  not turned into a newline.
+
+**See also:** [[Formatted Strings]]
 
 ## Literal Reals
     2.54, 0.0, -3e10, 3.2E-2, pi

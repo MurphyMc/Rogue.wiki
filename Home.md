@@ -1,7 +1,7 @@
 ## Rogue Language Documentation
 ### [Under Construction]
 
-### [[Language Guide]]
+### [[Primer]]
 
 ### [[Syntax Guide]]
 
